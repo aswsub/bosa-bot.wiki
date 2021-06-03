@@ -10,3 +10,7 @@
 # To-do
    * [To do list](Bot-to-do-list)
 
+
+# How can you contribute?
+   * [To do list](Bot-to-do-list)
+
