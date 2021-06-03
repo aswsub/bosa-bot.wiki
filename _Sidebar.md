@@ -1,6 +1,6 @@
 # [Home](Home)
 # Setup
-  * [Local bot setup](Bot-Setup-on-local-computer)*
+  * [Local bot setup](Bot-Setup-on-local-computer)
       * [Running the bot](Running-bot)
 
 
