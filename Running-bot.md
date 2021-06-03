@@ -23,4 +23,4 @@ cd YOURPATHTOTHEFOLDER/bot
 
 - Otherwise, go to the [Issues tab](https://github.com/absozero/BOSA-bot/issues) to open an issue about it.
 
-- Join the help server for faster replies: [BOSA-bot server](https://discord.gg/tmFf5zt827)
+###  Join the help server for faster replies: [BOSA-bot server](https://discord.gg/tmFf5zt827)
