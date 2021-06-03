@@ -12,5 +12,5 @@
 
 
 # How can you contribute?
-   * [To do list](Bot-to-do-list)
+   * [Contributions](How-to-Help)
 
