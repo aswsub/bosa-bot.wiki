@@ -1,3 +1,5 @@
+# This is the first step to setting up BOSA-bot locally. Do these steps before any other step.
+
 ## Downloading requirements to run the bot
 -Download source code from 'releases' tab on github or clone using git:
 ```
