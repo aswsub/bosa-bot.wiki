@@ -20,3 +20,7 @@ cd YOURPATHTOTHEFOLDER/bot
 
 ![printedlines](https://cdn.discordapp.com/attachments/829239591952580651/845096493429817385/unknown.png)
 - If there are error messages read the instructions in this part of the wiki again and/or go to <https://www.google.com/> to find the reason for the error and the fixes for the problem.
+
+- Otherwise, go to the [Issues tab](https://github.com/absozero/BOSA-bot/issues) to open an issue about it.
+
+- Join the help server for faster replies: [BOSA-bot server](https://discord.gg/tmFf5zt827)
