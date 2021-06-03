@@ -7,5 +7,5 @@
   * [Running the bot](Running-bot)
 
 #To-do
-   * [To do list]()
+   * [To do list](Bot-to-do-list)
 
