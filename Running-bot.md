@@ -1,4 +1,4 @@
-**# If you are running the bot yourself, everything from [Setup](Bot-Setup-on-local-computer) MUST be completed.**
+# ** If you are running the bot yourself, everything from [Setup](Bot-Setup-on-local-computer) MUST be completed.**
 ***run the bot.py*** file using 
 ```py
 python bot.py
