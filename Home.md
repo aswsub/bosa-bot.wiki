@@ -1,6 +1,6 @@
 # Welcome to the *BOSA-bot* wiki!
 
-* Here is where the documentation for BOSA-bot is.
+##  Here is where the documentation for BOSA-bot is.
 
 ### Setup instructions: [Setup](Bot-Setup-on-local-computer)
 
