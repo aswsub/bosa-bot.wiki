@@ -49,3 +49,5 @@ git clone https://github.com/absozero/BOSA-bot.git
   - Since we will be running the bot from inside the 'bot' folder.
 
   - ***You are now done with the initial setup!*** 
+
+## Now, head to [Running the bot](Running-bot) to finish up the setup of the bot.
