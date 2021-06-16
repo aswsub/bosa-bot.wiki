@@ -14,9 +14,8 @@ git clone https://github.com/absozero/BOSA-bot.git
   - Enter this in and follow all of the prompts that the terminal may give you(Answer yes to everything it asks so the package installs properly. You can copy from github and past it in the terminal using the clipboard button and using Ctrl/Command-V).
 
   ```
-  python -m pip install -r requirements.txt
+  pip install -r requirements.txt
   ```
-  ![pip](https://cdn.discordapp.com/attachments/829239591952580651/845095266939568158/unknown.png)
 
   - Congrats! You have finished ***downloading the requirements to run the bot!***
   
