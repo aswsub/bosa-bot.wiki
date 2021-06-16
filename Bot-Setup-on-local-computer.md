@@ -5,7 +5,7 @@
 ```
 git clone https://github.com/absozero/BOSA-bot.git
 ```
-- Requires ***python interpreter downloaded*** and the discord.py module
+- Requires ***python interpreter downloaded*** and the discord.py module with its subdependencies
 
   - <https://www.python.org/downloads> Install python and remember to select the option to ***install pip in the settings tab*** for the installation since we will be needing that for **installing packages.**
 
