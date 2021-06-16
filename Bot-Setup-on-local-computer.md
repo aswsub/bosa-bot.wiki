@@ -26,28 +26,13 @@ git clone https://github.com/absozero/BOSA-bot.git
   - After creating a bot in the bot tab, copy the token by pressing the copy button
   - ![Copy](https://cdn.discordapp.com/attachments/829239591952580651/845070279322370092/68747470733a2f2f73636f6e74656e742d6c6178332d312e63646e696e7374616772616d2e636f6d2f762f7435312e323838.png) 
 
-- Then, in the 'bot' folder of the source code ***make a file called info.json.***
+- Then, in the 'bot' folder of the source code ***make a file called info.py.***
 
-  - In ***info.json*** put the following(enter token you copied where it says to put it):
-  ```json
-  {
-    "Token": "YOUR TOKEN GOES HERE"
-  }
-  ```
-
-  - There is ***one last thing to do*** to be able to run the bot.
-  - In bot.py, there should be this code
+  - In ***info.py*** put the following(enter token you copied where it says to put it):
   ```python
-  with open("BOSA-bot/bot/info.json") as f:
-    info = json.load(f)
+  token = 'YOUR TOKEN GOES HERE'
   ```
-  - Change the value to this:
-  ```python
-  with open("info.json") as f:
-    info = json.load(f)
-  ```
-  - Since we will be running the bot from inside the 'bot' folder.
-
+  - Since we are making a variable with the token in it that the bot.py file can call, it uses the token inside the variable to run the discord bot.
   - ***You are now done with the initial setup!*** 
 
 ## Now, head to [Running the bot](Running-bot) to finish up the setup of the bot.
