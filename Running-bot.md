@@ -2,7 +2,7 @@
 -  In whatever terminal you use, make sure the ***terminal is at the directory*** in which the file is in.
 
 - In most terminals, you can use this command to change the directory:
-```
+```shell
 cd "Full Path to folder where the bot files are"
 ```
 ```shell
