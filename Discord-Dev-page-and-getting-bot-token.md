@@ -7,7 +7,7 @@
 
 - Then, in the 'bot' folder of the source code ***make a file called info.py.***
 
-  - In ***info.py*** put the following(enter token you copied where it says to put it):
+  - In ***info.py*** put the following(enter token you copied where it says to put it, basically replace where it says to put your token underneath. Replace everything between the apostrophes with the token, _but don't delete the apostrophes themselves_):
   ```python
   token = 'YOUR TOKEN'
   ```
