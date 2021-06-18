@@ -28,4 +28,4 @@ cd "full path to the folder where requirements.txt is stored"
   
 
 
-## Now, head to [Running the bot](Running-bot) to finish up the setup of the bot.
+## Now, head to [Finish necessary bot registration and token collection and usage](Discord-Dev-page-and-getting-bot-token) to finish up the setup of the bot
