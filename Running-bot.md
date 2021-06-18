@@ -5,8 +5,8 @@
 ```shell
 cd "Full Path to folder where the bot files are"
 ```
-```shell
 - An example of changing the directory:
+```shell
 (example: cd C:/Users/Name/Desktop/bot, where inside the folder "bot", there is the file "BOTSTARTER.py")
 ```
 ***run the bot.py*** file using 
