@@ -6,7 +6,7 @@
 
 # Running Bot
   * [Running the bot](Running-bot)
-  * [Another way to run the bot](Running-using-link)
+  * [Another way to run the bot(Deprecated)](Running-using-link)
 
 # To-do
    * [To do list](Bot-to-do-list)
