@@ -1,6 +1,7 @@
 # [Home](Home)
 # Setup
   * [Local bot setup](Bot-Setup-on-local-computer)
+  * [Bot registration and token collection](Discord-Dev-page-and-getting-bot-token)
 
 
 # Running Bot
