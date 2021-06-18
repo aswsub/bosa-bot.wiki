@@ -1,16 +1,17 @@
 # If you are running the bot yourself, everything from [Setup](Bot-Setup-on-local-computer) MUST be completed.
-***run the bot.py*** file using 
-```py
-python BOTSTARTER.py
-```
 -  In whatever terminal you use, make sure the ***terminal is at the directory*** in which the file is in.
 
 - In most terminals, you can use this command to change the directory:
 ```
 cd PATHTOTHEFOLDER/bot (ex: cd C:/Users/Name/Desktop/bot, where inside the folder "bot", there is the file "BOTSTARTER.py")
+
+***run the bot.py*** file using 
+```py
+python BOTSTARTER.py
+```
+
 ```
 ![terminal](https://cdn.discordapp.com/attachments/829239591952580651/845095992504483910/unknown.png)
-  - Where **YOURPATHTOTHEFOLDER** is just the path to bot folder
 
   -If you have any specific problems on this part, [google](https://www.google.com/) may be a great place to go to.
 
