@@ -24,7 +24,7 @@ python BOTSTARTER.py
 - If you were able to run the command and ***A few lines about the bot and it starting are printed, then congrats! You just successfully ran your own instance*** of the bot!
 
 ![printedlines](https://cdn.discordapp.com/attachments/829239591952580651/845096493429817385/unknown.png)
-  - To run the bot again, just run the "BOTSTARTER.py" file again using the instructions and guidelines mentioned at the beginning of this page.
+- _**To run the bot again, just run the "BOTSTARTER.py" file again using the instructions and guidelines mentioned at the beginning of this page.**_
 - If there are error messages read the instructions in the wiki again and/or go to <https://www.google.com/> to find the reason for the error and the fixes for the problem.
 
 - Otherwise, if the error is my fault, go to the [Issues tab](https://github.com/absozero/BOSA-bot/issues) to open an issue about it.
