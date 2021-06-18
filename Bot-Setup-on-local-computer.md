@@ -15,7 +15,7 @@ git clone https://github.com/absozero/BOSA-bot.git
 cd "full path to the folder where requirements.txt is stored" 
 ```
 - An example of changing the directory:
-```
+```shell
 (ex: cd C:/Users/Name/Desktop/bot, where inside the folder "bot" the "requirements.txt" file is located)
 ```
   - Enter this in and follow all of the prompts that the terminal may give you(Answer yes to everything it asks so the package installs properly. You can copy from github and past it in the terminal using the clipboard button and using Ctrl/Command-V).
