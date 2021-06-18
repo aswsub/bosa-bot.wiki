@@ -3,7 +3,7 @@
 
 - In most terminals, you can use this command to change the directory:
 ```shell
-cd |Full Path to folder where the bot's files are|
+cd |Full Path to folder where the bot\'s files are|
 ```
 ```shell
 (example: |cd C:/Users/Name/Desktop/bot|, where inside the folder "bot", there is the file "BOTSTARTER.py")
