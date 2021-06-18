@@ -4,7 +4,7 @@
 - In most terminals, you can use this command to change the directory:
 ```
 cd PATHTOTHEFOLDER/bot (ex: cd C:/Users/Name/Desktop/bot, where inside the folder "bot", there is the file "BOTSTARTER.py")
-
+```
 ***run the bot.py*** file using 
 ```py
 python BOTSTARTER.py
