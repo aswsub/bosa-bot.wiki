@@ -12,4 +12,6 @@
   token = 'YOUR TOKEN'
   ```
   - Since we are making a variable with the token in it that the bot.py file can call, it uses the token inside the variable to run the discord bot.
-  
+  - **We have finished the setup of the bot. Now all there is is to run the bot.**
+
+## Now, head to [Running the bot](Running-bot) to finish up the setup of the bot.
