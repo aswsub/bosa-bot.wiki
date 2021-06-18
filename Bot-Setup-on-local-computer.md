@@ -10,7 +10,10 @@ git clone https://github.com/absozero/BOSA-bot.git
   - <https://www.python.org/downloads> Install python and remember to select the option to ***install pip in the settings tab*** for the installation since we will be needing that for **installing packages.**
 
   - After the ***python interpreter has installed, open your terminal***(cmd, bash, powershell, etc.)
-
+  - Change the terminal directory to the location of requirements.txt. You can do this by entering this in the terminal:
+```
+cd "full path to the folder where requirements.txt is stored" (ex: cd C:/Users/Name/Desktop/bot, where inside the folder "bot" the requirements.txt is located)
+```
   - Enter this in and follow all of the prompts that the terminal may give you(Answer yes to everything it asks so the package installs properly. You can copy from github and past it in the terminal using the clipboard button and using Ctrl/Command-V).
 
   ```
@@ -29,7 +32,7 @@ git clone https://github.com/absozero/BOSA-bot.git
 
   - In ***info.py*** put the following(enter token you copied where it says to put it):
   ```python
-  token = 'YOUR TOKEN GOES HERE'
+  token = 'YOUR TOKEN'
   ```
   - Since we are making a variable with the token in it that the bot.py file can call, it uses the token inside the variable to run the discord bot.
   - ***You are now done with the initial setup!*** 
