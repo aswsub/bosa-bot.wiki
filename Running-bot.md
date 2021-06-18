@@ -2,8 +2,11 @@
 -  In whatever terminal you use, make sure the ***terminal is at the directory*** in which the file is in.
 
 - In most terminals, you can use this command to change the directory:
+```shell
+cd "Full Path to folder where the bot's files are"
 ```
-cd "Full Path to folder where the bot's files are" (ex: cd C:/Users/Name/Desktop/bot, where inside the folder "bot", there is the file "BOTSTARTER.py")
+```shell
+(example: cd C:/Users/Name/Desktop/bot, where inside the folder "bot", there is the file "BOTSTARTER.py")
 ```
 ***run the bot.py*** file using 
 ```py
