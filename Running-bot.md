@@ -10,7 +10,7 @@ cd PATHTOTHEFOLDER/bot (ex: cd C:/Users/Name/Desktop/bot, where inside the folde
 python BOTSTARTER.py
 ```
 
-```
+
 ![terminal](https://cdn.discordapp.com/attachments/829239591952580651/845095992504483910/unknown.png)
 
   -If you have any specific problems on this part, [google](https://www.google.com/) may be a great place to go to.
