@@ -9,14 +9,10 @@ cd "Full Path to folder where the bot files are"
 ```shell
 (example: cd C:/Users/Name/Desktop/bot, where inside the folder "bot", there is the file "main.py")
 ```
-***run the main.py*** file using 
-```python
-python main.py
-```
-There is another file called "mainu.py", the u standing for updater, that, when run, will automatically pull from the stable main branch.
+Run the file called **runner.py** that, when run, will automatically pull from the stable main branch.
 - **To be run, this file requires the repo to have been initially cloned using git(or overwritten by cloning this repo from git) and ***git must be installed on your computer for this.*** 
 ```python
-python mainu.py
+python runner.py
 ```
 - You could also just run **bot.py** from the main source code folder, it does the same thing. There is just more code to look at and if it fails to load there will be a long error message.
 
