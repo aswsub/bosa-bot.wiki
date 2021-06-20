@@ -14,7 +14,7 @@ cd "Full Path to folder where the bot files are"
 python main.py
 ```
 There is another file called "mainu.py", the u standing for updater, that, when run, will automatically pull from the stable main branch.
-**To be run, this file requires the repo to have been initially cloned using git(or overwritten by cloning this repo from git) and ***git must be installed on your computer for this.*** 
+- **To be run, this file requires the repo to have been initially cloned using git(or overwritten by cloning this repo from git) and ***git must be installed on your computer for this.*** 
 ```python
 python mainu.py
 ```
