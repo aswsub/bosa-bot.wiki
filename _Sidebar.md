@@ -15,5 +15,5 @@
 # How can you contribute?
    * [Contributions](How-to-Help)
 
-#Bot information
+# Bot information
 
