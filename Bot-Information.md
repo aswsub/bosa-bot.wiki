@@ -16,5 +16,5 @@ pip install "module name"
 
 ***
 
-**draw**
+**praw**
 * This is a module that allows the bot to get data from posts on reddit. Since the code to run the command that uses this module is located inside a cog, it is optional to install this module, but the command(s) related to getting reddit posts will not work.
