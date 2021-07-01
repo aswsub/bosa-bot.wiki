@@ -16,4 +16,5 @@
    * [Contributions](How-to-Help)
 
 # Bot information
+   * [Information/Cool facts](Bot-information)
 
