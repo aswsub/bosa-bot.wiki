@@ -1,6 +1,6 @@
 # This bot is currently being developed in:
 **Python version:**
-* _3.9.6_
+* _[3.9.6](https://www.python.org/downloads/)_
 ## It uses the modules:
 * To install a module in python just open terminal and enter:
 ```python
