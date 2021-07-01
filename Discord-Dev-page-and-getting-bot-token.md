@@ -14,6 +14,15 @@
   }
   ```
   - Since we are making a variable with the token in it that the bot.py file can call, it uses the token inside the variable to run the discord bot.
+  - If you are going to have the praw module with the bot then you need the following credentials here(You need a reddit account in order to use the praw functions. If you don't have and/or dont want to make a reddit account then just delete the 'Reddit.py' file in the cogs folder):
+  - To learn how to get the reddit secret watch this video(from 0:16-0:50): [Reddit secret](https://www.youtube.com/watch?v=Q5u6MDQAG7I)
+  ```json
+  {
+    "reddit_secret": "REDDIT_SECRET",
+    "reddit_username": "YOUR_USERNAME",
+    "reddit_password": "YOUR_PASSWORD",
+    "reddit_useragent": "pythonpraw" 
+  }
   - **We have finished the setup of the bot. Now all there is is to run the bot.**
 
 ## Now, head to [Running the bot](Running-bot) to start running and using the bot on the discord service.
