@@ -14,6 +14,10 @@ Run the file called **runner.py** that, when run, will automatically pull from t
 ```python
 python runner.py
 ```
+If on linux, this should work:
+```python
+python3 runner.py
+```
 - You could also just run **bot.py** from the main source code folder, it does the same thing. There is just more code to look at and if it fails to load there will be a long error message.
 
 ![terminal](https://cdn.discordapp.com/attachments/829239591952580651/845095992504483910/unknown.png)
