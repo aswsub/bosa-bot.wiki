@@ -1,1 +1,1 @@
-[Home](Home.md)
+[Documentation](https://absozero.github.io/BOSA-bot)
